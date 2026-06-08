@@ -1,0 +1,6 @@
+node_modules/
+database/inventario.db
+screenshots/
+*.pdf
+*.docx
+generate_*.py
